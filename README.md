@@ -1,6 +1,6 @@
 # AI 额度助手
 
-Windows 10/11 x64 的 AI 额度悬浮球，可查看 Codex、Antigravity 和 Claude 的额度；Claude 统一入口可选择第三方 API 或本机状态栏接入。
+Windows 10/11 x64 的 AI 额度悬浮球，可查看 Codex、Antigravity 和 Claude 的额度；Claude 统一入口支持第三方 API 额度与桌面本机任务状态、会话名称，也保留状态栏接入。
 
 [下载最新 Windows 版本](https://github.com/stengger/ai-quota-assistant-releases/releases/latest)
 
