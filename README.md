@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity 和 Claude 的额度。左键展开额度详情，右键查看当前应用的任务和会话。
 
-当前版本 **1.8.12**。重启或更新后，Codex 任务列表会显示本机最近的未归档会话。从 Codex 或 Antigravity 任务列表点击 T3 Code 会话，可打开对应对话。
+当前版本 **1.8.13**。Codex、Antigravity 和 Claude 的托盘悬停提示统一显示当前应用、额度与任务状态。关闭任务监测或状态暂不可获取时会明确提示，长额度说明也会保留任务状态。
 
 选择 Claude Desktop 的第三方 API 余额来源后，可从任务卡片返回本机 Cowork 会话。
 
