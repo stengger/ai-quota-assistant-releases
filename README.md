@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity 和 Claude 的额度。左键展开额度详情，右键查看当前应用的任务和会话。
 
-当前版本 **1.9.4**。手动切换悬浮球的应用后会保留选择 30 秒，随后恢复按任务状态自动切换。可从悬浮球设置检查并安装更新。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.9.4)
+当前版本 **1.9.5**。消耗偏快和过快分别显示黄色、红色慢转分段环，临近重置仍有余量时显示来源色粒子。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.9.5)
 
 额度配速会将已用比例与当前窗口已过时间作比较。悬浮球上的配速刻度可对照当前用量与均匀用量，展开详情可按额度组查看各窗口的配速与建议。可在「设置 → 通用 → 配速提示」开启可选的外圈光效和「慢点蹬／猛猛蹬」趣味文案气泡，也可关闭配速提示。
 
