@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity 和 Claude 的额度。左键展开额度详情，右键查看当前应用的任务和会话。
 
-当前版本 **1.9.5**。消耗偏快和过快分别显示黄色、红色慢转分段环，临近重置仍有余量时显示来源色粒子。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.9.5)
+当前版本 **1.9.6**。修复 Antigravity 客户端与 Tools 切换后的刷新冷却，底栏和详情同步显示剩余冷却时间。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.9.6)
 
 额度配速会将已用比例与当前窗口已过时间作比较。悬浮球上的配速刻度可对照当前用量与均匀用量，展开详情可按额度组查看各窗口的配速与建议。可在「设置 → 通用 → 配速提示」开启可选的外圈光效和「慢点蹬／猛猛蹬」趣味文案气泡，也可关闭配速提示。
 
