@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity 和 Claude 的额度。左键展开额度详情，右键查看当前应用的任务和会话。
 
-当前版本 **1.10.2**。Antigravity 客户端未运行时，可通过官方 Antigravity CLI 读取 Gemini 和 Claude/GPT 的完整分组额度，并优先复用 T3 Code 的 CLI 会话。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.10.2)
+当前版本 **1.10.3**。多周期配速提示优化：长周期额度平稳或偏紧时，短周期余量不再触发「猛蹬」粒子和提醒；配速气泡、悬停提示和系统通知统一标明触发窗口。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.10.3)
 
 额度配速会将已用比例与当前窗口已过时间作比较。悬浮球上的配速刻度可对照当前用量与均匀用量，展开详情可按额度组查看各窗口的配速与建议。可在「设置 → 通用 → 配速提示」开启可选的外圈光效和「慢点蹬／猛猛蹬」趣味文案气泡，也可关闭配速提示。
 
