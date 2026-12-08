@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity 和 Claude 的额度。左键展开额度详情，右键查看当前应用的任务和会话。
 
-当前版本 **1.9.6**。修复 Antigravity 客户端与 Tools 切换后的刷新冷却，底栏和详情同步显示剩余冷却时间。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.9.6)
+当前版本 **1.10.1**。Antigravity 客户端未运行时，自动复用 T3 Code 或 Antigravity CLI/ACP 的本机登录凭据，并优化主卡片、详情页和设置页的错误恢复引导。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.10.1)
 
 额度配速会将已用比例与当前窗口已过时间作比较。悬浮球上的配速刻度可对照当前用量与均匀用量，展开详情可按额度组查看各窗口的配速与建议。可在「设置 → 通用 → 配速提示」开启可选的外圈光效和「慢点蹬／猛猛蹬」趣味文案气泡，也可关闭配速提示。
 
@@ -39,7 +39,7 @@
 | Codex 的 ChatGPT 订阅额度 | 在本机 Codex 登录 ChatGPT 订阅账号。助手会查找可用的 Codex CLI（`codex.exe`），包括桌面端运行时里的副本。提示找不到时，可在助手的「Codex → 高级路径与环境变量 → Codex CLI 路径」选择已有文件，本机没有时再安装 CLI。 |
 | Codex 的第三方 API 额度 | 在 Codex 配好受支持的服务（如 Sub2API、帅 API）和对应的密钥。直连时助手按现有配置查询。帅 API 的账户余额需在平台开启密钥查询权限。使用 CC Switch 聚合时，还需要在 CC Switch 启用聚合并让 Codex 连接其本地代理。 |
 | OpenAI API 组织费用 | 使用 OpenAI API 连接，并将有组织费用读取权限的管理员密钥放入 `OPENAI_ADMIN_KEY` 环境变量。 |
-| Antigravity 额度 | 打开本机 Antigravity 客户端并登录，刷新时保持运行即可。助手未发现客户端时，也可使用已有的 Antigravity Tools 当前账号。 |
+| Antigravity 额度 | 优先读取正在运行的 Antigravity 客户端。客户端未运行时，自动复用 T3 Code 或 Antigravity CLI/ACP 的本机登录。若没有可用的本机登录，仍兼容 Antigravity Tools 当前账号。 |
 | Claude Desktop · 第三方 API 余额 | 在 CC Switch 中选好 Claude Desktop 当前服务并启用受支持的 `Bearer GET /v1/usage` 额度查询模板。配置后可关闭 CC Switch。要查看 Cowork 任务，还需在 Claude 桌面端打开过本机会话。 |
 | Claude Code · 状态栏额度 | 使用能提供额度窗口的账号登录本机 Claude Code，在助手的 Claude 设置中点击「安装状态栏接入」，重新打开 Claude Code 并发起一次请求。要记录任务状态，再点击「安装任务 Hooks」。 |
 
