@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity 和 Claude 的额度。左键展开额度详情，右键查看当前应用的任务和会话。
 
-当前版本 **1.10.15**。修复 T3 Code 仅保存 ACP 凭据时 Antigravity 令牌过期后需重新发起对话才能刷新的问题，支持自动通过本机官方 CLI 隔离续期并查询完整分组额度。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.10.15)
+当前版本 **1.11.0**。新增悬浮球「按应用拆分」模式与多详情面板并排对照：可在「设置 → 通用 → 应用与悬浮球」切换为每个应用独立显示悬浮球，支持各自拖动、轻度邻球吸附对齐，以及同时展开多个详情面板并排查看。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.11.0)
 
 额度配速会将已用比例与当前窗口已过时间作比较。悬浮球上的配速刻度可对照当前用量与均匀用量，展开详情可按额度组查看各窗口的配速与建议。可在「设置 → 通用 → 配速提示」开启可选的外圈光效和「慢点蹬／可以猛蹬」趣味文案气泡，也可关闭配速提示。
 
@@ -32,7 +32,7 @@
 
 **安装版和便携版都自带 Python 和 Qt 运行库。** 在 Windows 11 x64 或 Windows 10 x64（1809 及以上）上可直接打开，启动助手无需另装 Python、PySide6、Node.js 或 Git。在线更新和 Claude Code 接入使用系统自带的 Windows PowerShell。
 
-在「设置 → 通用 → 应用与自动切换」勾选想看的应用并保存。首次启动默认只启用 Codex。只用 Antigravity 或 Claude，也可以选中它再取消 Codex。
+在「设置 → 通用 → 应用与悬浮球」勾选想看的应用并保存。首次启动默认只启用 Codex。只用 Antigravity 或 Claude，也可以选中它再取消 Codex。启用多个应用后，可在此处切换「合并显示」或「按应用拆分」。
 
 | 想查看的内容 | 需要准备什么 |
 | --- | --- |
