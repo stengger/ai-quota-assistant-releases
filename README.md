@@ -2,7 +2,7 @@
 
 在 Windows 桌面上查看 Codex、Antigravity、Claude 和自定义服务的额度。左键展开额度详情，支持任务监测的应用还可右键查看任务和会话。
 
-当前版本 **1.15.0**。新增 `get_quota`，可单独授权 AI 读取悬浮球最近刷新的额度。默认关闭。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.15.0)
+当前版本 **1.15.1**。在线更新增加启动确认和失败回退，保留含额外文件的旧目录。[本版使用说明](https://github.com/stengger/ai-quota-assistant-releases/releases/tag/v1.15.1)
 
 固定 Antigravity 周额度时，同组 5 小时额度用尽后，球上保留周额度数字，外圈显示常亮红色实线。悬停可查看原因和服务提供的重置时间。红色分段光效仍表示消耗过快。
 
